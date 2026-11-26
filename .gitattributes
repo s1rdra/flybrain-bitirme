@@ -2,3 +2,5 @@
 *.sh text eol=lf
 Dockerfile text eol=lf
 *.bat text eol=crlf
+# GitHub language stats: count the Python code, not the bundled GUI page
+app/static/*.html linguist-detectable=false
