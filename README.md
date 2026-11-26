@@ -1,5 +1,17 @@
 # Sanal Meyve Sineği Beyni — Bitirme Projesi
 
+> **English summary** — An interactive whole-brain simulation of the fruit fly (*Drosophila melanogaster*).
+> It runs a spiking (LIF) model on the full FlyWire connectome (~127k active neurons), built on
+> [qp-hiro/flybrain](https://github.com/qp-hiro/flybrain), a pure-NumPy port of the Shiu et al. 2024 (*Nature*) model.
+> On top of it I built a browser GUI that draws ~106k neurons live as they fire, lets you stimulate senses
+> (taste, smell, vision, temperature, sound), apply "drugs" (neurotransmitter sliders), silence cell types (lesions),
+> and read out the fly's decision (feed, escape, walk, turn). The whole environment is Dockerized and runs
+> with the same commands on macOS (Apple Silicon) and Windows.
+>
+> **Tech:** Python · NumPy · SciPy · pandas · JavaScript (Canvas) · Docker
+>
+> *(Turkish documentation below — graduation project.)*
+
 Meyve sineğinin tam beyin haritası (FlyWire connectome, ~127 bin aktif nöron) üzerinde
 spiking (LIF) simülasyonu. Kaynak proje: [qp-hiro/flybrain](https://github.com/qp-hiro/flybrain)
 — Shiu ve ark. 2024 (Nature) modelinin saf NumPy hali (orijinalle r = 0.94 uyumlu).
